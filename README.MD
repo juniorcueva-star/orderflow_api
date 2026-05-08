@@ -6,3 +6,6 @@
 
 ![estructura del proyecto ](DOCS/a1.png)
 
+## registramos la app
+![registro de app ](DOCS/a2.png)
+
