@@ -9,3 +9,5 @@
 ## registramos la app
 ![registro de app ](DOCS/a2.png)
 
+## creamos el serializers
+![serializers ](DOCS/a3.png)
